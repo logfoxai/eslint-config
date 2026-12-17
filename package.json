@@ -1,0 +1,39 @@
+{
+  "name": "@logfox/eslint-config",
+  "version": "0.0.0-development",
+  "description": "Shared ESLint config for Logfox repos",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/logfoxai/eslint-config.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint . --fix",
+    "lint:check": "eslint .",
+    "validate": "npm run lint"
+  },
+  "peerDependencies": {
+    "eslint": ">=10.0.0"
+  },
+  "dependencies": {
+    "@eslint/js": "10.0.1",
+    "globals": "17.15.0",
+    "typescript-eslint": "8.76.0"
+  },
+  "devDependencies": {
+    "eslint": "10.17.0"
+  }
+}
