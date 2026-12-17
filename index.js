@@ -126,6 +126,12 @@ export default tseslint.config(
         },
     },
     {
+        files: ['**/*.tsx'],
+        rules: {
+            'max-lines-per-function': ['error', {max: 50, skipBlankLines: true, skipComments: true}],
+        },
+    },
+    {
         ignores: ['**/node_modules/**', '**/dist/**', '**/coverage/**', '**/*.d.ts'],
     },
 );
