@@ -1,0 +1,1 @@
+# @logfox/eslint-config
